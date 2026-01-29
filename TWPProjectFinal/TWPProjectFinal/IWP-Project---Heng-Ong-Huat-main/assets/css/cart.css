@@ -1,0 +1,133 @@
+/* Cart page - external CSS */
+.cart-page {
+  display: flex;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.cart-main {
+  flex: 2;
+  min-width: 280px;
+}
+
+.cart-summary {
+  flex: 1;
+  min-width: 260px;
+}
+
+.cart-page .cart-main h1 {
+  color: #423529;
+  margin-bottom: 8px;
+}
+
+.cart-page .cart-main > p {
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.cart-page .summary-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  border: 1px solid #f2e8dc;
+  height: fit-content;
+}
+
+.cart-page .cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #f9f2ed;
+}
+
+.cart-page .qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cart-page .qty .qty-form {
+  display: inline;
+}
+
+.cart-page .qty .qty-remove {
+  margin-left: 12px;
+}
+
+.cart-page .qty .qty-remove button {
+  color: #c44;
+  font-size: 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.cart-page .qty button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #f2e8dc;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-page .pay-btn {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: linear-gradient(135deg, #8E2E3E, #a73d4d);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cart-page .pay-btn:hover {
+  opacity: 0.95;
+}
+
+.cart-page .empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+
+.cart-page .empty a {
+  color: #8E2E3E;
+}
+
+.cart-page .cart-main .cart-item-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.cart-page .item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.cart-page .item.total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.cart-page .summary-box h3 {
+  color: #423529;
+  margin-bottom: 20px;
+}
